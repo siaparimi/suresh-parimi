@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>Suresh Parimi — Products: AI Job Search Agent, Ebooks and Courses</title>
-<meta name="description" content="Products by Suresh Parimi: Your Personalized AI Job Search Agent with live 1:1 setup (€33.99 + VAT), ebooks on Rovo agents and testing AI systems, Courses coming soon, and a free AI QA guide.">
+<meta name="description" content="Products by Suresh Parimi: Your Personalized AI Job Search Agent with live 1:1 setup (€33.99 + VAT), ebooks on Rovo agents and testing AI systems, three live Courses at $19.99 each, and a free AI QA guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -191,6 +191,21 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
 .product-card .pc-price{font-family:Montserrat,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.03em;margin-top:auto}
 .product-card .pc-price span{font-family:"Open Sans",sans-serif;font-weight:400;font-size:12.5px;color:var(--faint)}
 .product-card a{color:var(--red);font-family:Montserrat,sans-serif;font-weight:700;font-size:14.5px;text-decoration:none;margin-top:10px;min-height:44px;display:flex;align-items:center}
+
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px;align-items:stretch}
+.course-card{border:1px solid var(--line);border-radius:20px;padding:28px;background:#fff;display:flex;flex-direction:column}
+.course-card small{font-weight:800;letter-spacing:.16em;font-size:11.5px;color:var(--red)}
+.course-card h3{font-size:24px;line-height:1.18;letter-spacing:-.025em;margin:16px 0 10px}
+.course-card p{color:var(--muted);font-size:15px;margin:0}
+.course-card .byline{font-size:14px;font-weight:700;color:#111;margin-top:16px}
+.course-meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.course-card .price{margin-top:auto}
+.course-card .btn{width:100%;padding:15px 20px;font-size:15.5px}
+.card-course-list{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:10px;color:var(--muted);font-size:14px;line-height:1.45}
+.card-course-list li{padding-top:10px;border-top:1px solid var(--line)}
+.card-course-list li:first-child{border-top:0;padding-top:0}
+.product-card .card-kicker{font-weight:800;letter-spacing:.16em;font-size:11.5px;color:var(--red);margin-bottom:12px}
+@media(max-width:980px){.course-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1080px){.agent-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:980px){.hero-grid,.flag-grid,.news-grid,.cmd-grid,.about-grid,.book-grid,.pillars,.cmd-highlights{grid-template-columns:minmax(0,1fr)}.guide-visual{grid-template-columns:1fr;margin-top:92px}.stack{max-width:480px}}
 @media(max-width:760px){.nav-cta{display:none}nav{gap:18px}nav a{font-size:15.5px}}
@@ -257,7 +272,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <article class="product-card"><span class="pill pill-live">● LIVE NOW</span><h3>Your Personalized AI Job Search Agent</h3><p>Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent.</p><div class="pc-price">€33.99 <span>+ VAT</span></div><a href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Buy on Gumroad →</a><a href="#job-search-agent" style="margin-top:0">Watch the demo ↓</a></article>
      <article class="product-card"><span class="pill pill-live">● LIVE NOW</span><h3>Advanced Rovo Agents for Jira</h3><p>87-page ebook: build and evaluate eight engineering specialists.</p><div class="pc-price">€4.99 <span>+ VAT</span></div><a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Buy the ebook →</a><a href="#rovo-ebook" style="margin-top:0">Details ↓</a></article>
      <article class="product-card"><span class="pill pill-soon">COMING SOON</span><h3>Testing the Untestable</h3><p>The next ebook: testing systems that never answer the same way twice.</p><div class="pc-price">Coming soon</div><a href="#testing-the-untestable">Details ↓</a></article>
-     <article class="product-card"><span class="pill pill-soon">COMING SOON</span><h3>Courses</h3><p>AI QA Evaluation, end to end — golden datasets, LLM-as-judge, RAG quality and release evidence.</p><div class="pc-price">Coming soon</div><a href="#courses">Preview the course ↓</a></article>
+     <article class="product-card"><div class="card-kicker">01 · COURSES</div><span class="pill pill-live">● 3 LIVE NOW</span><h3>Online Courses</h3><ul class="card-course-list"><li>Claude Code for Beginners: Build an AI Job Search Agent</li><li>AI in finance: Google sheets, AI, Finance with Codex</li><li>Playwright + Codex + Git+JIRA: E2E Agentic Test Automation</li></ul><div class="pc-price">$19.99 <span>each</span></div><a href="#courses">See the courses ↓</a></article>
      <article class="product-card"><span class="pill pill-live">● FREE</span><h3>The Fast-Track AI QA Roadmap</h3><p>12-page free guide: skills, projects, tools and a 90-day roadmap.</p><div class="pc-price">€0 <span>free</span></div><a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Get the free guide →</a><a href="#free-guide" style="margin-top:0">Details ↓</a></article>
     </div>
    </div>
@@ -369,48 +384,41 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
   <!-- PRODUCT: COURSES -->
  <div class="product-block" id="courses">
   <div class="wrap">
-   <span class="pill pill-udemy">PRODUCT 04 · COURSES · COMING SOON</span>
-   <h2 style="margin-top:22px">Courses</h2>
-   <p class="flag-sub">AI QA Evaluation — Build Production-Ready Evaluation Systems End to End</p>
-   <p class="flag-tools">Playwright · TypeScript · Python · DeepEval · Arize Phoenix · RAGAS · Rovo<br>+ Release Governance</p>
-   <p class="flag-red">An on-demand course · 100% hands-on</p>
-   <p class="big-copy"><strong>My AI QA Evaluation course is coming soon, available on Udemy when it goes live.</strong> It is a project-based, on-demand course for testing production-ready LLM, RAG and agentic systems with today’s leading evaluation tooling — built <strong>entirely around real-world quality work</strong>, so you can apply what you learn immediately: <strong>golden datasets, LLM-as-judge rubrics, RAG groundedness, conversational AI testing, agentic test generation, CI quality gates and evidence packs</strong> a release lead would actually sign.</p>
-   <p class="big-copy">Watch it whenever it suits you, pause, rewind, and build along — <strong>end-to-end practical projects created by Suresh Parimi</strong>, a quality engineering lead and AI evaluation architect working on conversational AI in production, where the output changes every run and the release decision still has to be defended.</p>
+   <div class="kicker">01 · COURSES · LIVE NOW</div>
+   <h2>Courses</h2>
+   <p class="lede" style="margin-top:24px;max-width:880px">Three live online courses created by Suresh Parimi — $19.99 each. Build an AI job search agent with Claude Code, put Codex to work in Google Sheets and finance, or build end-to-end agentic test automation with Playwright.</p>
 
-   <div class="flag-grid">
-    <div>
-     <div class="stack">
-      <h3>THE COURSE TOOL STACK</h3>
-      <ul>
-       <li><span class="glyph" style="background:#2ead33">Pw</span>Playwright</li>
-       <li><span class="glyph" style="background:#3178c6">TS</span>TypeScript</li>
-       <li><span class="glyph" style="background:#3776ab">Py</span>Python</li>
-       <li><span class="glyph" style="background:#7c3aed">De</span>DeepEval</li>
-       <li><span class="glyph" style="background:#e85d04">Ph</span>Arize Phoenix</li>
-       <li><span class="glyph" style="background:#0f766e">Ra</span>RAGAS</li>
-       <li><span class="glyph" style="background:#0052cc">Ro</span>Rovo</li>
-      </ul>
-     </div>
-     <div class="creator"><small>Created by</small><b>Suresh Parimi</b><span>AI Evaluation Architect</span></div>
-    </div>
+   <div class="course-grid">
+    <article class="course-card">
+     <small>COURSE 01</small>
+     <h3>Claude Code for Beginners: Build an AI Job Search Agent</h3>
+     <p>A beginner course in Claude Code, built around creating an AI job search agent.</p>
+     <p class="byline">Created by Suresh Parimi</p>
+     <div class="course-meta"><span class="chip">1h 42m</span><span class="chip">19 lectures</span><span class="chip">Live now</span></div>
+     <div class="price"><b>$19.99</b></div>
+     <a class="btn btn-red" href="https://www.udemy.com/course/claude-code-for-beginners-build-an-ai-job-search-agent/" target="_blank" rel="noopener">View the course →</a>
+    </article>
 
-    <div>
-     <ul class="checks">
-      <li><span class="tick">✓</span><div><b>Automation that still matters</b><span>Maintainable Playwright, TypeScript and Python test architecture — the foundation every AI QA role still screens for.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Evaluating non-deterministic systems</b><span>Golden datasets, rubrics, LLM-as-judge and thresholds in DeepEval — how you test output that changes every run.</span></div></li>
-      <li><span class="tick">✓</span><div><b>RAG &amp; conversational AI quality</b><span>Retrieval quality, groundedness and hallucination checks with Arize Phoenix and RAGAS, plus conversation-level test design.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Agentic testing with Rovo</b><span>Engineering agents that draft, humans who decide — with evaluation on the agents themselves.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Release governance</b><span>CI quality gates and evidence packs that turn evaluation scores into a go / no-go decision.</span></div></li>
-     </ul>
-     <p class="lede" style="margin-top:32px;font-size:16.5px">The course is in production. Price, curriculum and launch date will be listed where the course is available on Udemy when it goes live — get the free guide below and you will hear about the launch first.</p>
-    </div>
+    <article class="course-card">
+     <small>COURSE 02</small>
+     <h3>AI in finance: Google sheets, AI, Finance with Codex</h3>
+     <p>Google Sheets, AI and finance with Codex.</p>
+     <p class="byline">Created by Suresh Parimi</p>
+     <div class="course-meta"><span class="chip">10h 40m</span><span class="chip">75 lectures</span><span class="chip">Live now</span></div>
+     <div class="price"><b>$19.99</b></div>
+     <a class="btn btn-red" href="https://www.udemy.com/course/codex-for-finance-professionals-automate-google-sheets/" target="_blank" rel="noopener">View the course →</a>
+    </article>
+
+    <article class="course-card">
+     <small>COURSE 03</small>
+     <h3>Playwright + Codex + Git+JIRA: E2E Agentic Test Automation</h3>
+     <p>End-to-end agentic test automation with Playwright, Codex, Git and JIRA.</p>
+     <p class="byline">Created by Suresh Parimi</p>
+     <div class="course-meta"><span class="chip">6h 25m</span><span class="chip">76 lectures</span><span class="chip">11 students</span><span class="chip">Live now</span></div>
+     <div class="price"><b>$19.99</b></div>
+     <a class="btn btn-red" href="https://www.udemy.com/course/playwright-codex-agentic-test-automation-from-jira/" target="_blank" rel="noopener">View the course →</a>
+    </article>
    </div>
-
-   <div class="cta-row">
-    <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Courses Coming Soon — Get Notified</a>
-    <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Follow on LinkedIn</a>
-   </div>
-   <p class="cta-note" style="color:#33506e;font-weight:600">On-demand and project-based — learn anywhere, anytime</p>
   </div>
  </div>
 
@@ -447,7 +455,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <li><span class="tick">✓</span><div>3 portfolio projects that prove you can evaluate real AI systems</div></li>
      <li><span class="tick">✓</span><div>30+ tools worth your time, filtered from the noise</div></li>
      <li><span class="tick">✓</span><div>A 90-day roadmap from classic QA to AI QA</div></li>
-     <li><span class="tick">✓</span><div><strong>+</strong> First word on the Courses launch and new ebooks</div></li>
+     <li><span class="tick">✓</span><div><strong>+</strong> First word on new Courses and ebooks</div></li>
     </ul>
    </div>
 
@@ -477,7 +485,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <li><span class="tick">✓</span><div>Evaluation tools and techniques worth adopting — and what to ignore</div></li>
      <li><span class="tick">✓</span><div>Rovo agents and agentic testing patterns from real engineering work</div></li>
      <li><span class="tick">✓</span><div>Skills the AI QA job market keeps asking for, and how to prove them</div></li>
-     <li><span class="tick">✓</span><div>Courses, ebook and Personalized AI Job Search Agent launches, first</div></li>
+     <li><span class="tick">✓</span><div>New Courses, ebooks and Personalized AI Job Search Agent updates, first</div></li>
     </ul>
     <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener" style="width:100%">Subscribe Free via Gumroad</a>
     <p class="privacy" style="text-align:center">Start with the free guide — that puts you on the list.</p>
@@ -512,8 +520,8 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
   <div class="narrow faq">
    <div class="kicker">FAQ</div>
    <h2 style="margin-bottom:44px;font-size:clamp(36px,5vw,60px)">Questions, Answered.</h2>
-   <details><summary>What products does Suresh sell here?</summary><p>Everything sits together under <a href="#products">Products</a>: Your Personalized AI Job Search Agent (€33.99 + VAT, live 1:1 setup included), the Advanced Rovo Agents for Jira ebook, Testing the Untestable (coming soon), Courses (coming soon), and a free AI QA guide.</p></details>
-   <details><summary>When are the Courses out, and what will they cost?</summary><p>The AI QA Evaluation course is in production and coming soon, available on Udemy when it goes live. Price, full curriculum and launch date will be listed there at launch. Get the <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">free guide</a> and you will hear about the launch first.</p></details>
+   <details><summary>What products does Suresh sell here?</summary><p>Everything sits together under <a href="#products">Products</a>: Your Personalized AI Job Search Agent (€33.99 + VAT, live 1:1 setup included), the Advanced Rovo Agents for Jira ebook, Testing the Untestable (coming soon), three live Courses at $19.99 each, and a free AI QA guide.</p></details>
+   <details><summary>Which Courses are live, and what do they cost?</summary><p>Three courses created by Suresh Parimi are live at $19.99 each: <a href="https://www.udemy.com/course/claude-code-for-beginners-build-an-ai-job-search-agent/" target="_blank" rel="noopener">Claude Code for Beginners: Build an AI Job Search Agent</a> (1h 42m, 19 lectures), <a href="https://www.udemy.com/course/codex-for-finance-professionals-automate-google-sheets/" target="_blank" rel="noopener">AI in finance: Google sheets, AI, Finance with Codex</a> (10h 40m, 75 lectures), and <a href="https://www.udemy.com/course/playwright-codex-agentic-test-automation-from-jira/" target="_blank" rel="noopener">Playwright + Codex + Git+JIRA: E2E Agentic Test Automation</a> (6h 25m, 76 lectures).</p></details>
    <details><summary>How do I get the free AI QA guide?</summary><p>Download it free (€0) on <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Gumroad</a> — the 12-page Fast-Track Roadmap, yours instantly. That also puts you on the AI QA Horizon Watchers list.</p></details>
    <details><summary>Who is this content for?</summary><p>Manual testers moving into automation, SDETs and QA leads whose products now include LLMs, RAG or agents, and anyone preparing for AI QA interviews who wants an order to learn things in.</p></details>
    <details><summary>What does Advanced Rovo Agents for Jira cover?</summary><p>Eight engineering specialists built as Rovo agents — from product intelligence and refinement through quality engineering and operations to release readiness — including how to evaluate the agents themselves. It is an 87-page PDF ebook, €4.99 + VAT, delivered instantly by <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Gumroad</a>.</p></details>
