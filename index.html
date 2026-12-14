@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Suresh Parimi — QA, AI Testing, Books and JSCommander</title>
+<meta name="description" content="Build production AI QA and evaluation systems end to end. Free AI QA guide, AI QA Evaluation Mastery, books on Rovo agents, JSCommander, QA consulting and career guidance from Suresh Parimi, Amsterdam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0a0a0a;--muted:#3d4652;--faint:#6b7684;--red:#920000;--red-dark:#4d0a0a;--blue:#2f6fe4;--sky:#1298d8;--yellow:#f2e600;--band:#e9efef;--panel:#f2f6f6;--line:#d7dee2;--navy:#0a1b36}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Open Sans",system-ui,sans-serif;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{width:min(1240px,100% - 48px);margin:0 auto}
+.narrow{width:min(920px,100% - 48px);margin:0 auto}
+h1,h2,h3,.mont{font-family:Montserrat,system-ui,sans-serif}
+h2{font-size:clamp(38px,5.6vw,72px);line-height:1.06;letter-spacing:-.025em;font-weight:800;margin:0}
+.lede{font-size:19px;color:var(--muted);max-width:760px}
+section{padding:88px 0}
+.rule{border:0;border-top:1px solid #9aa5ad;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:700;border-radius:999px;padding:17px 34px;min-height:60px;font-size:17px;text-align:center;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#730000}
+.btn-outline{background:#fff;border-color:var(--red);color:var(--red)}
+.btn-yellow{background:var(--yellow);color:#111;width:100%;font-size:20px;padding:19px 30px}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-dark{background:#111;color:#fff}
+
+/* Nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;gap:26px;min-height:96px;padding:10px 0}
+.brand{text-decoration:none;margin-right:auto;line-height:1.05;min-height:48px;display:flex;flex-direction:column;justify-content:center}
+.brand .sp{font-family:Montserrat,sans-serif;font-weight:800;font-size:30px;letter-spacing:-.04em;color:var(--red)}
+.brand .sp span{color:#111}
+.brand small{font-size:9.5px;letter-spacing:.22em;font-weight:700}
+nav{display:flex;gap:24px;align-items:center}
+nav a{text-decoration:none;font-size:17px;font-weight:600;line-height:1.25;text-align:center;min-height:44px;display:flex;align-items:center}
+nav a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:#fff;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:700;font-size:15.5px;line-height:1.3;text-align:center;border-radius:24px;padding:13px 24px;max-width:270px;min-height:52px;display:flex;align-items:center}
+.login{text-decoration:none;font-size:17px;font-weight:600;line-height:1.25;text-align:center}
+
+/* Hero */
+.hero{padding:64px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.eyebrow{font-size:clamp(15px,1.8vw,21px);letter-spacing:.06em;font-weight:600}
+h1{font-size:clamp(44px,6vw,78px);line-height:1.05;letter-spacing:-.028em;font-weight:800;margin:26px 0 0}
+.authority{font-family:Montserrat,sans-serif;font-weight:800;color:var(--red-dark);font-size:clamp(21px,2.6vw,32px);line-height:1.22;letter-spacing:-.02em;margin:38px 0 0}
+.authority .cos{color:#111}
+.hero-sub{font-size:19px;color:var(--muted);margin:24px 0 0;max-width:600px}
+.hero-sub strong{color:#111}
+.hero-visual{background:linear-gradient(160deg,#eef3f3,#dfe9ec);padding:38px 38px 0;display:flex;flex-direction:column;align-items:center;position:relative}
+.hero-visual img{width:min(330px,80%);box-shadow:18px 24px 50px rgba(10,20,35,.28)}
+.hero-caption{width:100%;background:#111;color:#fff;margin-top:34px;padding:18px 22px;text-align:center}
+.hero-caption b{font-family:Montserrat,sans-serif;font-size:19px;display:block;line-height:1.25}
+.hero-caption span{font-size:13.5px;color:#c8d2dc}
+.cta-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:56px}
+.cta-note{text-align:center;font-size:18px;margin:24px 0 0}
+
+/* Flagship */
+.flag-sub{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,40px);letter-spacing:-.02em;margin:18px 0 0}
+.flag-tools{font-family:Montserrat,sans-serif;font-weight:700;font-style:italic;color:var(--red-dark);font-size:clamp(17px,2.2vw,23px);margin:22px 0 0;line-height:1.5}
+.flag-red{font-family:Montserrat,sans-serif;font-weight:800;color:var(--red-dark);font-size:clamp(19px,2.4vw,26px);margin:14px 0 0}
+.big-copy{font-size:clamp(18px,2.1vw,22px);line-height:1.62;margin:36px 0 0;max-width:1120px}
+.big-copy strong{font-weight:700}
+.flag-grid{display:grid;grid-template-columns:420px 1fr;gap:56px;margin-top:60px;align-items:start}
+.stack{border:3px solid #111;border-radius:28px;padding:30px 34px}
+.stack h3{margin:0 0 8px;font-size:15px;letter-spacing:.18em}
+.stack ul{list-style:none;padding:0;margin:0}
+.stack li{display:flex;align-items:center;gap:16px;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(23px,2.6vw,32px);letter-spacing:-.03em;padding:11px 0;line-height:1.1}
+.glyph{flex:none;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:15px;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:0}
+.instructor{text-align:center;margin-top:28px}
+.instructor small{font-size:17px;font-weight:600}
+.instructor b{display:block;font-family:Montserrat,sans-serif;font-size:32px;letter-spacing:-.03em;line-height:1.15}
+.instructor span{font-size:19px;color:var(--muted)}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:18px;font-size:18px}
+.checks li{display:grid;grid-template-columns:28px 1fr;gap:12px}
+.checks .tick{color:var(--blue);font-weight:800}
+.checks b{font-family:Montserrat,sans-serif}
+.checks span{color:var(--muted);display:block;font-size:16px}
+.inside-products{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.mini{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:22px}
+.mini small{font-weight:800;letter-spacing:.14em;font-size:11px;color:var(--red)}
+.mini h4{font-family:Montserrat,sans-serif;font-size:20px;line-height:1.2;margin:9px 0 7px;letter-spacing:-.02em}
+.mini p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.mini a{font-weight:700;color:var(--red);text-decoration:none}
+.center{text-align:center}
+.center .lede{margin-inline:auto}
+
+/* Free training */
+.badge-blue{display:inline-block;background:var(--blue);color:#fff;font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.04em;font-size:clamp(18px,2.4vw,26px);padding:6px 22px}
+.training h2{max-width:980px;margin:44px auto 0}
+.zero{font-size:24px;margin:26px 0 0}
+.free-time{color:var(--blue);font-style:italic;font-size:21px;margin:12px 0 0}
+.training-visual{position:relative;margin:76px auto 0;max-width:1080px;background:#dfe8ea;border-radius:26px;padding:26px;display:grid;grid-template-columns:1.25fr .75fr;gap:22px;text-align:left}
+.bonus-sticker{position:absolute;left:18px;top:-34px;transform:rotate(-5deg);z-index:2;max-width:340px}
+.bonus-sticker .top{background:var(--sky);color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:28px;padding:8px 20px;display:inline-block}
+.bonus-sticker .sub{background:#eaf6fb;border:1px solid #bcd9e8;border-radius:14px;padding:10px 16px;font-weight:700;font-size:14.5px;line-height:1.35}
+.eval-panel{background:#fff;border-radius:14px;padding:30px;min-height:360px}
+.eval-panel small{letter-spacing:.16em;font-weight:800;font-size:11px;color:var(--faint)}
+.eval-panel h3{font-size:27px;letter-spacing:-.025em;line-height:1.15;margin:10px 0 22px}
+.eval-row{display:grid;grid-template-columns:1fr auto;gap:14px;padding:13px 0;border-top:1px solid var(--line);font-size:15.5px}
+.eval-row b{font-family:Montserrat,sans-serif}
+.eval-row span{color:var(--muted)}
+.pass{color:#087a4b;font-weight:800}
+.guide-cover{background:linear-gradient(165deg,#102c5c,#050f22);color:#fff;border-radius:8px 16px 16px 8px;padding:28px 26px;display:flex;flex-direction:column;min-height:360px}
+.guide-cover .free{align-self:flex-start;background:#ffc46b;color:#2b1900;font-weight:800;font-size:11px;letter-spacing:.12em;padding:5px 11px;border-radius:99px}
+.guide-cover h3{font-size:30px;line-height:1.08;letter-spacing:-.03em;margin:22px 0 0}
+.guide-cover h3 span{color:#2ee6c8}
+.guide-cover p{color:#a9bdd6;font-size:14px}
+.guide-cover .author{margin-top:auto;letter-spacing:.2em;font-size:12px;font-weight:700}
+.quote-box{background:var(--panel);border-radius:8px;padding:36px 40px;text-align:left;margin:64px auto 0;max-width:920px;font-size:clamp(19px,2.3vw,24px);line-height:1.5;font-weight:600}
+.quote-box p{margin:0 0 22px}.quote-box p:last-child{margin:0}
+.learn{max-width:920px;margin:56px auto 0;text-align:left}
+.learn h3{font-size:26px;margin:0 0 26px}
+.learn ul{list-style:none;padding:0;margin:0;display:grid;gap:20px;font-size:19px}
+.learn li{display:grid;grid-template-columns:30px 1fr;gap:12px}
+.learn .tick{color:var(--blue);font-weight:800}
+.plus{font-family:Montserrat,sans-serif;font-weight:800;color:#e84c3d;font-size:clamp(24px,3.4vw,36px);line-height:1.25;margin:72px 0 0}
+.plus u{text-underline-offset:5px}
+.guide-title{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(23px,3vw,34px);line-height:1.3;letter-spacing:-.02em;margin:36px auto 0;max-width:760px}
+.guide-title span{color:#33475c}
+.access{max-width:820px;margin:64px auto 0}
+.access h3{font-size:clamp(28px,4vw,42px);letter-spacing:-.025em;margin:0}
+.access p{font-size:19px;font-weight:600;margin:12px 0 34px}
+.privacy{color:var(--faint);font-size:14.5px;margin-top:18px}
+
+/* Newsletter */
+.newsletter{background:var(--band)}
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.kicker{font-weight:800;letter-spacing:.2em;font-size:12.5px;color:var(--red);margin-bottom:18px}
+.news-card{background:#fff;border-radius:22px;padding:34px;box-shadow:0 18px 50px rgba(20,35,45,.08)}
+.news-card h3{font-size:24px;margin:0 0 20px;letter-spacing:-.02em}
+.news-card ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:15px;font-size:16.5px}
+.news-card li{display:grid;grid-template-columns:26px 1fr;gap:10px}
+.news-card .tick{color:var(--blue);font-weight:800}
+
+/* JSCommander */
+.cmd-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:start;margin-top:54px}
+.browser{background:#071426;border:1px solid #c4ced6;border-radius:18px;overflow:hidden;box-shadow:0 26px 70px rgba(10,20,35,.18)}
+.browser-bar{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#eef2f4}
+.dot{width:10px;height:10px;border-radius:50%;background:#b7c2cb}
+.url{margin-left:10px;font-size:12px;color:#52606d;background:#fff;padding:5px 12px;border-radius:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmd-caption{font-size:13px;color:var(--faint);margin:14px 2px 0;line-height:1.55}
+.feature-list{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:17px}
+.feature-list li{display:grid;grid-template-columns:28px 1fr;gap:11px}
+.feature-list .tick{color:var(--blue);font-weight:800}
+.feature-list b{font-family:Montserrat,sans-serif;display:block;line-height:1.3}
+.feature-list span{color:var(--muted);font-size:15px}
+
+/* Books */
+.books{background:var(--band)}
+.book-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;margin-top:52px;align-items:stretch}
+.book-main{background:#fff;border-radius:22px;padding:36px;display:grid;grid-template-columns:225px 1fr;gap:34px}
+.book-main img{box-shadow:14px 18px 40px rgba(10,20,35,.24)}
+.pill{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.13em;padding:6px 12px;border-radius:99px}
+.pill-live{background:#e2f4ec;color:#087a4b}.pill-soon{background:#fdf0d8;color:#8a5a00}
+.book-main h3,.book-soon h3{font-size:30px;line-height:1.14;letter-spacing:-.03em;margin:16px 0 10px}
+.book-main p,.book-soon p{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{font-size:12.5px;font-weight:700;border:1px solid var(--line);background:var(--panel);padding:5px 11px;border-radius:99px}
+.price{display:flex;align-items:baseline;gap:10px;margin:20px 0 20px;flex-wrap:wrap}
+.price b{font-family:Montserrat,sans-serif;font-size:38px;letter-spacing:-.04em}
+.price span{color:var(--faint);font-size:13.5px}
+.book-soon{background:#fff;border-radius:22px;padding:36px;display:flex;flex-direction:column}
+.soon-cover{border:2px dashed #d9b96a;border-radius:14px;padding:22px;margin-bottom:24px;background:#fdf8ec}
+.soon-cover b{font-family:Montserrat,sans-serif;font-size:25px;line-height:1.12;letter-spacing:-.03em;display:block}
+.soon-cover span{font-size:11px;letter-spacing:.18em;color:#8a5a00;font-weight:800}
+.book-soon .btn{margin-top:auto}
+
+/* Services / about / faq */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:52px}
+.service{border:1px solid var(--line);border-radius:22px;padding:38px}
+.service.highlight{border:2px solid #111}
+.service h3{font-size:29px;letter-spacing:-.03em;line-height:1.15;margin:6px 0 10px}
+.service>p{color:var(--muted)}
+.service ul{list-style:none;padding:0;margin:24px 0 30px}
+.service li{padding:14px 0;border-top:1px solid var(--line)}
+.service li b{font-family:Montserrat,sans-serif;display:block}
+.service li span{color:var(--muted);font-size:14.5px}
+.about{background:var(--band)}
+.about-grid{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start}
+.profile{background:#fff;border-radius:22px;padding:32px}
+.avatar{width:82px;height:82px;border-radius:22px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:Montserrat,sans-serif;font-size:28px;font-weight:800;letter-spacing:-.04em}
+.profile h3{font-size:27px;margin:20px 0 5px;letter-spacing:-.03em}
+.profile p{color:var(--muted);font-size:14.5px;margin:0}
+.profile .links{display:grid;gap:11px;margin-top:26px}
+.profile .btn{padding:13px 18px;min-height:52px;font-size:15px}
+.about-copy p{color:var(--muted);font-size:18px}
+.about-copy p strong{color:#111}
+.faq{max-width:860px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:Montserrat,sans-serif;font-weight:700;font-size:17.5px;padding:21px 38px 21px 0;position:relative;list-style:none;min-height:48px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;color:var(--red);font-size:26px;font-weight:600}
+details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin:0 0 24px;max-width:720px}
+details a{color:var(--red);font-weight:700}
+footer{background:#111;color:#fff;padding:54px 0 62px}
+.foot{display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+footer .brand .sp span{color:#fff}
+.foot p{color:#aeb9c4;font-size:13.5px;margin:14px 0 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
+.foot-links a{color:#dbe3ea;text-decoration:none;font-size:15px;font-weight:600;padding:10px 12px;min-height:44px;display:flex;align-items:center}
+.foot-links a:hover{color:#fff}
+
+@media(max-width:1080px){nav{display:none}.login{display:none}}
+@media(max-width:980px){
+ .hero-grid,.flag-grid,.news-grid,.cmd-grid,.two,.about-grid,.book-grid{grid-template-columns:1fr}
+ .training-visual{grid-template-columns:1fr;margin-top:92px}
+ .stack{max-width:480px}
+}
+@media(max-width:640px){
+ section{padding:64px 0}.hero{padding:40px 0 60px}
+ .wrap,.narrow{width:calc(100% - 36px)}
+ .nav{min-height:78px;gap:14px}.nav-cta{font-size:13px;padding:10px 16px;border-radius:18px;max-width:190px}
+ .brand .sp{font-size:25px}
+ .btn{width:100%;padding:16px 22px;font-size:16px}
+ .cta-row{display:grid}
+ .hero-visual{padding:26px 20px 0}
+ .inside-products{grid-template-columns:1fr}
+ .book-main{grid-template-columns:1fr;padding:26px}.book-main img{width:205px}
+ .book-soon,.service,.news-card{padding:26px}
+ .quote-box{padding:28px 24px}
+ .bonus-sticker{left:8px;max-width:285px}.bonus-sticker .top{font-size:22px}
+ .training-visual{padding:18px}
+ .stack{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Suresh Parimi — home"><span class="sp">S<span>P</span></span><small>SURESH PARIMI</small></a>
+  <nav aria-label="Sections">
+   <a href="#about">About</a>
+   <a href="#mastery">AI QA<br>Training</a>
+   <a href="#books">AI QA<br>Books</a>
+   <a href="#free-training">Free Training<br>&amp; Guides</a>
+   <a href="#jscommander">JSCommander<br>Job Agent</a>
+  </nav>
+  <a class="nav-cta" href="#mastery">Join AI QA Evaluation Mastery 7-in-1</a>
+  <a class="login" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Linked<br>In</a>
+ </div>
+</header>
+
+<main id="top">
+
+ <!-- HERO -->
+ <div class="hero">
+  <div class="wrap">
+   <div class="hero-grid">
+    <div>
+     <div class="eyebrow">HANDS-ON · PROJECT-BASED · REAL-WORLD</div>
+     <h1>Build Production AI QA &amp; Evaluation Systems End to End</h1>
+     <p class="authority">Quality Engineering Lead · AI Evaluation Architect<br><span class="cos">PostNL · Canon · Dolby · Pfizer · J.P. Morgan</span></p>
+     <p class="hero-sub">Books, hands-on projects and a tester community from <strong>Suresh Parimi</strong> in Amsterdam — for QA engineers, SDETs and leads who have to prove LLM, RAG and agentic systems are ready to release, not just demo them.</p>
+    </div>
+    <div class="hero-visual">
+     <img src="assets/img0.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi — eight engineering specialists connected from product intelligence to a human release decision">
+     <div class="hero-caption"><b>Suresh Parimi</b><span>AI evaluation · test architecture · release governance</span></div>
+    </div>
+   </div>
+   <div class="cta-row">
+    <a class="btn btn-red" href="#mastery">Explore AI QA Evaluation Mastery 7-in-1</a>
+    <a class="btn btn-outline" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">▶&nbsp; Get the Free AI QA Guide</a>
+   </div>
+   <p class="cta-note">Self-paced · Templates &amp; code included · Lifetime updates</p>
+  </div>
+ </div>
+
+ <div class="wrap"><hr class="rule"></div>
+
+ <!-- FLAGSHIP -->
+ <section id="mastery">
+  <div class="wrap">
+   <h2>Build Production-Ready AI QA &amp; Evaluation Systems</h2>
+   <p class="flag-sub">Master AI QA Evaluation End-to-End</p>
+   <p class="flag-tools">Playwright · TypeScript · Python · DeepEval · Arize Phoenix · RAGAS · Rovo<br>+ Release Governance Module</p>
+   <p class="flag-red">Real-World Evaluation Projects · 100% Hands-On</p>
+   <p class="big-copy"><strong>AI QA Evaluation Mastery is a complete, project-based training program</strong> for testing production-ready LLM, RAG and agentic systems with today’s leading evaluation tooling. It is built <strong>entirely around real-world quality work</strong>, so you can apply what you learn immediately: <strong>golden datasets, LLM-as-judge rubrics, RAG groundedness, conversational AI testing, agentic test generation, CI quality gates and evidence packs</strong> a release lead would actually sign. Future modules and <strong>updates are included within the 7-in-1.</strong></p>
+   <p class="big-copy">You’ll work through <strong>end-to-end practical projects created by Suresh Parimi</strong>, a quality engineering lead and AI evaluation architect working on conversational AI in production — where the output changes every run and the release decision still has to be defended.</p>
+
+   <div class="flag-grid">
+    <div>
+     <div class="stack">
+      <h3>7-IN-1 TOOL STACK</h3>
+      <ul>
+       <li><span class="glyph" style="background:#2ead33">Pw</span>Playwright</li>
+       <li><span class="glyph" style="background:#3178c6">TS</span>TypeScript</li>
+       <li><span class="glyph" style="background:#3776ab">Py</span>Python</li>
+       <li><span class="glyph" style="background:#7c3aed">De</span>DeepEval</li>
+       <li><span class="glyph" style="background:#e85d04">Ph</span>Arize Phoenix</li>
+       <li><span class="glyph" style="background:#0f766e">Ra</span>RAGAS</li>
+       <li><span class="glyph" style="background:#0052cc">Ro</span>Rovo</li>
+      </ul>
+     </div>
+     <div class="instructor"><small>Instructor</small><b>Suresh Parimi</b><span>AI Evaluation Architect</span></div>
+    </div>
+
+    <div>
+     <ul class="checks">
+      <li><span class="tick">✓</span><div><b>Automation that still matters</b><span>Maintainable Playwright, TypeScript and Python test architecture — the foundation every AI QA role still screens for.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Evaluating non-deterministic systems</b><span>Golden datasets, rubrics, LLM-as-judge and thresholds in DeepEval — how you test output that changes every run.</span></div></li>
+      <li><span class="tick">✓</span><div><b>RAG &amp; conversational AI quality</b><span>Retrieval quality, groundedness and hallucination checks with Arize Phoenix and RAGAS, plus conversation-level test design.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Agentic testing with Rovo</b><span>Engineering agents that draft, humans who decide — with evaluation on the agents themselves.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Self-paced, templates &amp; code, lifetime updates</b><span>Project code, evaluation templates and release evidence packs you adapt to your own team.</span></div></li>
+     </ul>
+
+     <div class="inside-products">
+      <div class="mini">
+       <small>INSIDE THE SYSTEM · THE BOOK</small>
+       <h4>Advanced Rovo Agents for Jira</h4>
+       <p>Eight engineering specialists, real handoffs, and a human release decision. 87 pages, €4.99 + VAT.</p>
+       <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Get the book →</a>
+      </div>
+      <div class="mini">
+       <small>INSIDE THE SYSTEM · THE PRODUCT</small>
+       <h4>JSCommander Job Search AI Agent</h4>
+       <p>The command center that runs your job search like an operation — discovery, CVs, recruiters, follow-ups.</p>
+       <a href="#jscommander">See JSCommander →</a>
+      </div>
+     </div>
+    </div>
+   </div>
+
+   <div class="cta-row">
+    <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener" style="min-width:min(560px,100%)">Start Free — Get the AI QA Roadmap</a>
+   </div>
+   <p class="cta-note" style="color:var(--red);font-family:Montserrat,sans-serif;font-weight:800">Begin with the free guide, then go end to end</p>
+   <p class="cta-note" style="color:#33506e;font-weight:600;margin-top:10px">Self-paced and project-based — learn anywhere, anytime</p>
+  </div>
+ </section>
+
+ <div class="wrap"><hr class="rule"></div>
+
+ <!-- FREE TRAINING -->
+ <section class="training" id="free-training">
+  <div class="wrap center">
+   <span class="badge-blue">FREE TRAINING</span>
+   <h2>How to Evaluate Real-World AI Agents in 30 Minutes</h2>
+   <p class="zero">Zero to Hero Deep Dive</p>
+   <p class="free-time">Free on Gumroad.</p>
+
+   <div class="training-visual">
+    <div class="bonus-sticker"><span class="top">FREE BONUS:</span><div class="sub">Start the training and get the 12-page Fast-Track AI QA Roadmap!</div></div>
+    <div class="eval-panel">
+     <small>THE EVALUATION LOOP</small>
+     <h3>From “the demo looked fine” to a release decision</h3>
+     <div class="eval-row"><div><b>Golden dataset</b><br><span>Real cases, edge cases, failure cases</span></div><span class="pass">✓</span></div>
+     <div class="eval-row"><div><b>LLM-as-judge rubrics</b><br><span>DeepEval thresholds, not vibes</span></div><span class="pass">✓</span></div>
+     <div class="eval-row"><div><b>RAG groundedness</b><br><span>Phoenix traces · RAGAS scores</span></div><span class="pass">✓</span></div>
+     <div class="eval-row"><div><b>Human release decision</b><br><span>Evidence pack a lead can sign</span></div><span class="pass">✓</span></div>
+    </div>
+    <div class="guide-cover">
+     <span class="free">FREE GUIDE</span>
+     <h3>The Fast-Track <span>AI QA</span> Roadmap</h3>
+     <p>Skills · Projects · Resources<br>For testers, SDETs and QA leads moving into AI.</p>
+     <div class="author">S. PARIMI</div>
+    </div>
+   </div>
+
+   <div class="quote-box">
+    <p>I lead AI evaluation and test architecture for a conversational AI platform in production — where a chatbot has to be grounded, safe and ready to release, every time.</p>
+    <p>This free training is how I teach testers to evaluate real-world AI agents: the same loop, in 30 minutes, without the tool hype.</p>
+    <p>Suresh Parimi</p>
+   </div>
+
+   <div class="learn">
+    <h3>What you’ll Learn:</h3>
+    <ul>
+     <li><span class="tick">✓</span><div>What AI evaluation <em>really</em> is — and why you can’t test an LLM like a login form</div></li>
+     <li><span class="tick">✓</span><div>The key components every serious evaluation system must include</div></li>
+     <li><span class="tick">✓</span><div>How to evaluate agents with the right tooling (DeepEval, Arize Phoenix, RAGAS, Playwright)</div></li>
+     <li><span class="tick">✓</span><div>Golden datasets, rubrics and thresholds that survive a release meeting</div></li>
+     <li><span class="tick">✓</span><div><strong>+</strong> How to keep up with AI testing advances and stay focused in an overwhelming tool landscape</div></li>
+    </ul>
+   </div>
+
+   <p class="plus">Plus a <u>FREE</u> Bonus Guide<br>— 12 Pages — Yours Instantly</p>
+   <p class="guide-title"><span>The Guide:</span> The Fast-Track Roadmap to Become an AI QA Engineer (12 pages)</p>
+   <p class="lede" style="margin:20px auto 0">12 skills in the right order, 3 portfolio projects, 30+ tools worth your time, and a 90-day roadmap — skills, projects and resources, not another endless list.</p>
+
+   <div class="access">
+    <h3>Join testers &amp; Get Free Access.</h3>
+    <p>Inside: The 30-Minute Evaluation Deep Dive + Free 12-Page Roadmap</p>
+    <a class="btn btn-yellow" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">▶&nbsp; Get the FREE Training + Guide!</a>
+    <p class="privacy">Free (€0) on Gumroad — download it right away. Unsubscribe at any time.</p>
+   </div>
+  </div>
+ </section>
+
+ <!-- NEWSLETTER -->
+ <section class="newsletter" id="newsletter">
+  <div class="wrap news-grid">
+   <div>
+    <div class="kicker">THE NEWSLETTER</div>
+    <h2>AI QA Horizon Watchers</h2>
+    <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">Join testers and learn</p>
+    <p class="lede" style="margin-top:24px">Weekly discoveries from the horizon of AI quality — what actually changed in LLM evaluation, RAG testing, Rovo agents and the QA job market, filtered by someone shipping it in production. No noise, only things worth opening.</p>
+   </div>
+   <div class="news-card">
+    <h3>Every week, on your horizon:</h3>
+    <ul>
+     <li><span class="tick">✓</span><div>Evaluation tools and techniques worth adopting — and what to ignore</div></li>
+     <li><span class="tick">✓</span><div>Rovo agents and agentic testing patterns from real engineering work</div></li>
+     <li><span class="tick">✓</span><div>Skills the AI QA job market keeps asking for, and how to prove them</div></li>
+     <li><span class="tick">✓</span><div>Book launches and JSCommander updates, first</div></li>
+    </ul>
+    <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener" style="width:100%">Subscribe Free via Gumroad</a>
+    <p class="privacy" style="text-align:center">Start with the free guide — that puts you on the list.</p>
+   </div>
+  </div>
+ </section>
+
+ <!-- JSCOMMANDER -->
+ <section id="jscommander">
+  <div class="wrap">
+   <div class="kicker">THE SECOND PROGRAM · JSCOMMANDER</div>
+   <h2>Build Your Own Job Search AI Agent</h2>
+   <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">That does the heavy lifting of your job search</p>
+   <p class="lede" style="margin-top:24px;max-width:880px">Stop spending your evenings refreshing job boards. Your agent searches around the clock, tailors a CV to each job description, helps get applications out, and tracks every role, recruiter and follow-up in one command center — while you stay in control of the decisions that matter.</p>
+
+   <div class="cmd-grid">
+    <figure style="margin:0">
+     <div class="browser">
+      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">jscommander.vercel.app</span></div>
+      <a href="https://jscommander.vercel.app" target="_blank" rel="noopener"><img src="assets/img1.jpg" alt="Snapshot of the JSCommander homepage: Job Command Center with EU and USA filters, applied roles, JD fitment scores, recruiter names and resume PDFs"></a>
+     </div>
+     <figcaption class="cmd-caption">The live JSCommander homepage — pipeline, JD-fitment scores, recruiters and the exact resume PDF on every role. Recruiter email addresses are blurred in this snapshot.</figcaption>
+    </figure>
+
+    <div>
+     <ul class="feature-list">
+      <li><span class="tick">✓</span><div><b>24/7 job discovery — EU + USA</b><span>New matched roles surfaced continuously, not when you remember to look.</span></div></li>
+      <li><span class="tick">✓</span><div><b>JD-mirrored CVs, 95–100% fitment</b><span>Your real experience rewritten to the job description, with a fitment score on every role.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Exact resume PDF per application</b><span>The precise CV that was sent, attached to the card — no guessing what they read.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Recruiter name &amp; email tracking</b><span>Who posted it, how to reach them, and when to follow up, beside the role.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Status lanes</b><span>Discovered, applied, interviewing, blocked — every role in its true state.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Interviews &amp; next best actions</b><span>What needs you today: follow-ups due, interviews to prepare for, stale roles to revive.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Skills-in-demand intelligence</b><span>What the market keeps asking for — and where your CV already matches.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Countdown mission dashboard</b><span>Your search run like a mission, with a clock on it, so urgency never fades.</span></div></li>
+     </ul>
+     <div style="display:flex;flex-wrap:wrap;gap:14px">
+      <a class="btn btn-red" href="https://jscommander.vercel.app" target="_blank" rel="noopener">Open JSCommander →</a>
+      <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Get it for your search</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- BOOKS -->
+ <section class="books" id="books">
+  <div class="wrap">
+   <div class="kicker">THE BOOKS</div>
+   <h2>Field Guides from Production Work</h2>
+   <p class="lede" style="margin-top:24px">Short, practical books by S. Parimi — written for engineers who have to ship, evaluate and defend AI systems, not just demo them.</p>
+
+   <div class="book-grid">
+    <article class="book-main">
+     <img src="assets/img0.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi">
+     <div>
+      <span class="pill pill-live">● LIVE NOW</span>
+      <h3>Advanced Rovo Agents for Jira</h3>
+      <p><strong style="color:#111">Build and Evaluate Eight Engineering Specialists.</strong> Product intelligence, refinement, architecture, development, quality engineering, agile delivery, operations and release readiness — connected by real handoffs, and ending where it should: a human release decision.</p>
+      <div class="chips"><span class="chip">87 pages</span><span class="chip">PDF</span><span class="chip">8 Rovo agents</span><span class="chip">Evaluation included</span></div>
+      <div class="price"><b>€4.99</b><span>+ VAT · instant download via Gumroad</span></div>
+      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Buy on Gumroad →</a>
+     </div>
+    </article>
+
+    <article class="book-soon">
+     <div class="soon-cover"><span>IN PROGRESS</span><b style="margin-top:12px">Testing the<br>Untestable</b><p style="margin:12px 0 0;font-size:13px">S. PARIMI</p></div>
+     <span class="pill pill-soon">COMING SOON</span>
+     <h3>Testing the Untestable</h3>
+     <p>The next book: how to test systems that never answer the same way twice — LLM evaluation, RAG quality, agentic test generation and release governance for AI products.</p>
+     <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Follow for the launch</a>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <!-- CONSULTING + CAREER -->
+ <section id="services">
+  <div class="wrap">
+   <div class="kicker">WORK WITH SURESH</div>
+   <h2>For Teams Shipping AI.<br>For Engineers Finding Work.</h2>
+   <div class="two">
+    <article class="service highlight">
+     <div class="kicker">CONSULTING · FRACTIONAL / B2B</div>
+     <h3>AI quality, architected properly</h3>
+     <p>Fractional and B2B quality engineering leadership for teams whose AI features have outgrown their test strategy.</p>
+     <ul>
+      <li><b>AI evaluation architecture</b><span>LLM-as-judge, RAG evaluation, golden datasets — DeepEval and Arize Phoenix in your pipeline.</span></li>
+      <li><b>Test automation at scale</b><span>Playwright, TypeScript and Python frameworks teams can maintain after I leave.</span></li>
+      <li><b>Agentic test generation</b><span>Agents that draft, humans who decide — with evaluation on the agents themselves.</span></li>
+      <li><b>Release governance</b><span>Evidence packs, quality gates and go / no-go decisions leadership can trust.</span></li>
+     </ul>
+     <a class="btn btn-red" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Discuss your team →</a>
+    </article>
+
+    <article class="service" id="career">
+     <div class="kicker">CAREER GUIDANCE</div>
+     <h3>Find the job, then win it</h3>
+     <p>Coaching and mentoring for QA engineers and leads — the same system behind JSCommander, applied to your search.</p>
+     <ul>
+      <li><b>CV / JD fitment</b><span>Your real experience, mirrored to the role you want — title, skills, evidence, keywords.</span></li>
+      <li><b>Interview preparation</b><span>AI testing, test architecture and leadership rounds, rehearsed against the actual JD.</span></li>
+      <li><b>EU / US contracting guidance</b><span>B2B engagements across the EU, US and beyond — and HSM routes in the Netherlands.</span></li>
+      <li><b>Search operations</b><span>Recruiter outreach, pipeline discipline and follow-up that doesn’t rely on memory.</span></li>
+     </ul>
+     <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Book career guidance →</a>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <!-- ABOUT -->
+ <section class="about" id="about">
+  <div class="wrap about-grid">
+   <div class="profile">
+    <div class="avatar">SP</div>
+    <h3>Suresh Parimi</h3>
+    <p>Quality Engineering Lead &amp; AI Evaluation Architect<br>Amsterdam, Netherlands</p>
+    <div class="links">
+     <a class="btn btn-red" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn · /in/sparimi</a>
+     <a class="btn btn-outline" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Books on Gumroad</a>
+    </div>
+   </div>
+   <div class="about-copy">
+    <div class="kicker">ABOUT</div>
+    <h2 style="font-size:clamp(34px,4.6vw,54px)">Quality for Systems That Don’t Sit Still</h2>
+    <p style="margin-top:28px">Suresh leads <strong>AI evaluation and test architecture for PostNL’s conversational AI platform</strong> — the unglamorous, decisive work of proving a chatbot is grounded, safe and ready to release. Before that he led automation and releases at <strong>Canon Europe</strong>, with quality engineering across <strong>Dolby, Pfizer and J.P. Morgan’s Calypso</strong> platform.</p>
+    <p>His practice sits where classic QA discipline meets AI: <strong>Playwright, TypeScript and Python</strong> on one side; <strong>LLM-as-judge, RAG evaluation, DeepEval, Arize Phoenix, RAGAS and agentic test generation</strong> on the other — held together by release governance that keeps a human in the decision.</p>
+    <p>The training, the free roadmap, the newsletter, the books, JSCommander and the coaching are one system: learn the skills, prove them with projects, run the job search like an operation, and ship AI you can defend.</p>
+   </div>
+  </div>
+ </section>
+
+ <!-- FAQ -->
+ <section id="faq">
+  <div class="narrow faq">
+   <div class="kicker">FAQ</div>
+   <h2 style="margin-bottom:44px;font-size:clamp(36px,5vw,60px)">Questions, Answered.</h2>
+   <details><summary>How do I get the free training and AI QA guide?</summary><p>Get them free (€0) on <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Gumroad</a> — the 30-minute evaluation deep dive plus the 12-page Fast-Track Roadmap, yours instantly. That also puts you on the AI QA Horizon Watchers list.</p></details>
+   <details><summary>What is AI QA Evaluation Mastery 7-in-1?</summary><p>The flagship, project-based program: Playwright, TypeScript, Python, DeepEval, Arize Phoenix, RAGAS and Rovo, plus release governance — self-paced, with templates, code and lifetime updates. Start with the free guide, or message Suresh on <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a>.</p></details>
+   <details><summary>Who is this for?</summary><p>Manual testers moving into automation, SDETs and QA leads whose products now include LLMs, RAG or agents, and anyone preparing for AI QA interviews who wants an order to learn things in.</p></details>
+   <details><summary>What does Advanced Rovo Agents for Jira cover?</summary><p>Eight engineering specialists built as Rovo agents — from product intelligence and refinement through quality engineering and operations to release readiness — including how to evaluate the agents themselves. It is an 87-page PDF, €4.99 + VAT, delivered instantly by <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Gumroad</a>.</p></details>
+   <details><summary>What is JSCommander?</summary><p>A job-search command center: pipeline lanes, the exact tailored resume PDF on every card, recruiter tracking, a countdown for urgency, and skills intelligence from the roles you are targeting. See it live at <a href="https://jscommander.vercel.app" target="_blank" rel="noopener">jscommander.vercel.app</a>, or message Suresh on LinkedIn to get it set up for your search.</p></details>
+   <details><summary>Can I hire Suresh for my team?</summary><p>Yes — fractional and B2B quality engineering leadership: AI evaluation architecture, Playwright / TypeScript / Python automation, agentic test generation and release governance. Based in Amsterdam, working with teams across the EU and beyond. Connect with him on <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a>.</p></details>
+   <details><summary>What does career guidance include?</summary><p>CV-to-JD fitment using your real experience, interview preparation against the actual role, recruiter and pipeline strategy, and practical guidance on EU / US B2B contracting and Netherlands HSM routes.</p></details>
+   <details><summary>When is Testing the Untestable out?</summary><p>It is in progress. Join AI QA Horizon Watchers or follow Suresh on LinkedIn and you will hear about it first.</p></details>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div>
+   <a class="brand" href="#top"><span class="sp">S<span>P</span></span><small>SURESH PARIMI</small></a>
+   <p>Amsterdam · AI QA Evaluation Mastery · Books by S. Parimi · JSCommander · QA consulting &amp; career guidance</p>
+  </div>
+  <div class="foot-links">
+   <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Free training</a>
+   <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Gumroad</a>
+   <a href="https://jscommander.vercel.app" target="_blank" rel="noopener">JSCommander</a>
+   <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+ </div>
+</footer>
+
+</body>
+</html>
