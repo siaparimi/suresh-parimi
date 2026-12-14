@@ -105,11 +105,23 @@ h1 em{font-style:normal;color:var(--red)}
 .browser-bar{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#eef2f4}
 .dot{width:10px;height:10px;border-radius:50%;background:#b7c2cb}
 .url{margin-left:10px;font-size:12px;color:#52606d;background:#fff;padding:5px 12px;border-radius:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.browser video{display:block;width:100%;aspect-ratio:16/9;background:#071426;object-fit:cover}
 .cmd-caption{font-size:13px;color:var(--faint);margin:14px 2px 0;line-height:1.55}
 .feature-list{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:17px}
 .feature-list li{display:grid;grid-template-columns:28px 1fr;gap:11px}
 .feature-list b{font-family:Montserrat,sans-serif;display:block;line-height:1.3}
 .feature-list span{color:var(--muted);font-size:15px}
+.cmd-highlights{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.cmd-highlight{border-radius:20px;padding:26px 28px}
+.cmd-highlight.live{background:#111;color:#fff}
+.cmd-highlight.visa{background:var(--panel);border:2px solid #111}
+.cmd-highlight small{font-weight:800;letter-spacing:.16em;font-size:11.5px;color:var(--red)}
+.cmd-highlight.live small{color:#ffc46b}
+.cmd-highlight h3{font-size:clamp(21px,2.6vw,28px);line-height:1.18;letter-spacing:-.025em;margin:10px 0 8px}
+.cmd-highlight p{margin:0;font-size:15.5px;color:var(--muted)}
+.cmd-highlight.live p{color:#dbe3ea}
+.cmd-note{color:var(--muted);font-size:14.5px;margin:16px 0 0;max-width:520px}
+.cmd-note strong{color:#111}
 .agents-box{margin-top:76px;border:3px solid #111;border-radius:28px;padding:42px}
 .agents-box h3{font-size:clamp(30px,4vw,46px);letter-spacing:-.03em;line-height:1.1;margin:0}
 .agent-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:36px 0}
@@ -168,7 +180,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
 .foot-links{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
 .foot-links a{color:#dbe3ea;text-decoration:none;font-size:15px;font-weight:600;padding:10px 12px;min-height:44px;display:flex;align-items:center}
 @media(max-width:1080px){nav{display:none}.agent-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:980px){.hero-grid,.flag-grid,.news-grid,.cmd-grid,.about-grid,.book-grid,.pillars{grid-template-columns:1fr}.guide-visual{grid-template-columns:1fr;margin-top:92px}.stack{max-width:480px}}
+@media(max-width:980px){.hero-grid,.flag-grid,.news-grid,.cmd-grid,.about-grid,.book-grid,.pillars,.cmd-highlights{grid-template-columns:1fr}.guide-visual{grid-template-columns:1fr;margin-top:92px}.stack{max-width:480px}}
 @media(max-width:640px){
  section{padding:64px 0}.hero{padding:40px 0 60px}.wrap,.narrow{width:calc(100% - 36px)}
  .nav{min-height:78px;gap:14px}.nav-cta{font-size:13px;padding:10px 16px;border-radius:18px;max-width:190px}.brand .sp{font-size:25px}
@@ -209,7 +221,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <p class="hero-sub">I create and sell content for QA engineers, SDETs and leads: <strong>courses on Udemy, practical ebooks, and AI Agents</strong> — built from real work evaluating LLM, RAG and agentic systems in production. Everything is self-paced, on your schedule.</p>
     </div>
     <div class="hero-visual">
-     <img src="assets/img0.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi — eight engineering specialists connected from product intelligence to a human release decision">
+     <img src="assets/img-2a42f565.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi — eight engineering specialists connected from product intelligence to a human release decision">
      <div class="hero-caption"><b>Suresh Parimi</b><span>Course creator · author · AI Agent builder</span></div>
     </div>
    </div>
@@ -285,7 +297,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
 
    <div class="book-grid">
     <article class="book-main">
-     <img src="assets/img0.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi">
+     <img src="assets/img-2a42f565.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi">
      <div>
       <span class="pill pill-live">● LIVE NOW</span>
       <h3>Advanced Rovo Agents for Jira</h3>
@@ -315,17 +327,34 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
    <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">That does the heavy lifting of your job search</p>
    <p class="lede" style="margin-top:24px;max-width:880px">Stop spending your evenings refreshing job boards. JSCommander is the Job Search AI Agent I built and run: it searches around the clock, tailors a CV to each job description, helps get applications out, and tracks every role, recruiter and follow-up in one command center — while you stay in control of the decisions that matter.</p>
 
+   <div class="cmd-highlights">
+    <div class="cmd-highlight live">
+     <small>INCLUDED WITH YOUR PURCHASE</small>
+     <h3>Live setup included</h3>
+     <p>I work with every candidate who purchases this to set up your Job Search AI Agent live — configured around your target roles, locations and CV, so you are not left to figure it out alone.</p>
+    </div>
+    <div class="cmd-highlight visa">
+     <small>KEY BENEFIT · INDIA → EU</small>
+     <h3>Find jobs with visa sponsorship from India to the EU</h3>
+     <p>Your agent is set up to surface EU roles that mention visa sponsorship or relocation support, so candidates in India can focus their applications where sponsorship is on the table. Sponsorship is always the employer&rsquo;s decision and varies by role and country.</p>
+    </div>
+   </div>
+
    <div class="cmd-grid">
     <figure style="margin:0">
      <div class="browser">
-      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">jscommander.vercel.app</span></div>
-      <a href="https://jscommander.vercel.app" target="_blank" rel="noopener"><img src="assets/img1.jpg" alt="Snapshot of the JSCommander homepage: Job Command Center with EU and USA filters, applied roles, JD fitment scores, recruiter names and resume PDFs"></a>
+      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">JSCommander — 76-second walkthrough</span></div>
+      <video controls playsinline preload="metadata" poster="assets/img-018ef56c.jpg" aria-label="JSCommander walkthrough video: a tour of the Job Command Center dashboard, pipeline, JD-fitment scores, recruiters and resume PDFs">
+       <source src="assets/jscommander-walkthrough.mp4" type="video/mp4">
+       Your browser does not support HTML5 video.
+      </video>
      </div>
-     <figcaption class="cmd-caption">The live JSCommander homepage — pipeline, JD-fitment scores, recruiters and the exact resume PDF on every role. Recruiter contact details are blurred in this snapshot.</figcaption>
+     <figcaption class="cmd-caption">Press play: a 76-second walkthrough of the JSCommander dashboard — pipeline, JD-fitment scores, recruiters and the exact resume PDF on every role. Recruiter contact details are blurred.</figcaption>
     </figure>
 
     <div>
      <ul class="feature-list">
+      <li><span class="tick">✓</span><div><b>Visa-sponsorship roles — India to the EU</b><span>EU openings that mention visa sponsorship or relocation support, flagged for candidates applying from India.</span></div></li>
       <li><span class="tick">✓</span><div><b>24/7 job discovery — EU + USA</b><span>New matched roles surfaced continuously, not when you remember to look.</span></div></li>
       <li><span class="tick">✓</span><div><b>JD-mirrored CVs with a fitment score</b><span>Your real experience rewritten to the job description, scored on every role.</span></div></li>
       <li><span class="tick">✓</span><div><b>Exact resume PDF per application</b><span>The precise CV that was sent, attached to the card — no guessing what they read.</span></div></li>
@@ -335,10 +364,12 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
       <li><span class="tick">✓</span><div><b>Skills-in-demand intelligence</b><span>What the market keeps asking for — and where your CV already matches.</span></div></li>
       <li><span class="tick">✓</span><div><b>Countdown mission dashboard</b><span>Your search run like a mission, with a clock on it, so urgency never fades.</span></div></li>
      </ul>
+     <div class="price" style="margin:0 0 18px"><b>€11.99</b><span>+ VAT · via Gumroad</span></div>
      <div style="display:flex;flex-wrap:wrap;gap:14px">
-      <a class="btn btn-red" href="https://jscommander.vercel.app" target="_blank" rel="noopener">Open JSCommander →</a>
+      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Get JSCommander — €11.99 →</a>
       <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Ask about the agent</a>
      </div>
+     <p class="cmd-note"><strong>Gumroad purchase note:</strong> Live setup included — I work with every candidate who purchases this to set up your Job Search AI Agent live, including a search set up to find jobs with visa sponsorship from India to the EU.</p>
     </div>
    </div>
 
@@ -464,7 +495,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
    <details><summary>How do I get the free AI QA guide?</summary><p>Download it free (€0) on <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Gumroad</a> — the 12-page Fast-Track Roadmap, yours instantly. That also puts you on the AI QA Horizon Watchers list.</p></details>
    <details><summary>Who is this content for?</summary><p>Manual testers moving into automation, SDETs and QA leads whose products now include LLMs, RAG or agents, and anyone preparing for AI QA interviews who wants an order to learn things in.</p></details>
    <details><summary>What does Advanced Rovo Agents for Jira cover?</summary><p>Eight engineering specialists built as Rovo agents — from product intelligence and refinement through quality engineering and operations to release readiness — including how to evaluate the agents themselves. It is an 87-page PDF ebook, €4.99 + VAT, delivered instantly by <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Gumroad</a>.</p></details>
-   <details><summary>What is JSCommander?</summary><p>The Job Search AI Agent Suresh built: continuous job discovery, JD-mirrored CVs with the exact resume PDF on every card, recruiter tracking, status lanes, a countdown for urgency, and skills intelligence from the roles you are targeting. See it live at <a href="https://jscommander.vercel.app" target="_blank" rel="noopener">jscommander.vercel.app</a>.</p></details>
+   <details><summary>What is JSCommander?</summary><p>The Job Search AI Agent Suresh built: continuous job discovery, JD-mirrored CVs with the exact resume PDF on every card, recruiter tracking, status lanes, a countdown for urgency, and skills intelligence from the roles you are targeting. Watch the <a href="#agents">76-second walkthrough</a> above, then get it for €11.99 + VAT on <a href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Gumroad</a>.</p></details>
    <details><summary>When is Testing the Untestable out?</summary><p>The ebook is in progress. Join AI QA Horizon Watchers or follow Suresh on <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a> and you will hear about it first.</p></details>
   </div>
  </section>
@@ -480,7 +511,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
    <a href="#udemy">Udemy course</a>
    <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Free guide</a>
    <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Ebooks</a>
-   <a href="https://jscommander.vercel.app" target="_blank" rel="noopener">JSCommander</a>
+   <a href="#agents">JSCommander</a>
    <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a>
   </div>
  </div>
