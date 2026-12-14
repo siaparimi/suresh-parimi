@@ -1,9 +1,10 @@
-# Suresh Parimi — AI QA Evaluation, Books & JSCommander
+# Suresh Parimi — Content, Udemy Courses, Ebooks & AI Agents
 
 Live: https://suresh-parimi.vercel.app
 
-Ecosystem homepage: free AI QA roadmap, Advanced Rovo Agents for Jira,
-Testing the Untestable (coming soon), JSCommander job-search AI agent,
-QA consulting and career guidance.
+Content-only homepage: free AI QA roadmap, Udemy courses (coming soon),
+Advanced Rovo Agents for Jira ebook, Testing the Untestable (coming soon),
+JSCommander job-search AI agent and Rovo AI agents.
 
-Static site: `index.html` + `assets/`. Deploy: Vercel project `suresh-parimi`.
+Static site: `index.html` + `assets/` (images also as base64 .txt for GitHub text push).
+Deploy: Vercel project `suresh-parimi`.
