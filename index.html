@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
-<title>Suresh Parimi — Courses, Ebooks and AI Agents for AI QA</title>
-<meta name="description" content="Content by Suresh Parimi: an AI QA Evaluation course coming soon on Udemy, ebooks on Rovo agents and testing AI systems, Your Personalized AI Job Search Agent Job Search AI Agent, and a free AI QA guide.">
+<title>Suresh Parimi — Products: AI Job Search Agent, Ebooks and Courses</title>
+<meta name="description" content="Products by Suresh Parimi: Your Personalized AI Job Search Agent with live 1:1 setup (€33.99 + VAT), ebooks on Rovo agents and testing AI systems, Courses coming soon, and a free AI QA guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -100,7 +100,8 @@ h1 em{font-style:normal;color:var(--red)}
 .soon-cover b{font-family:Montserrat,sans-serif;font-size:25px;line-height:1.12;letter-spacing:-.03em;display:block}
 .soon-cover span{font-size:11px;letter-spacing:.18em;color:#8a5a00;font-weight:800}
 .book-soon .btn{margin-top:auto}
-.cmd-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:start;margin-top:54px}
+.cmd-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:52px;align-items:start;margin-top:54px}
+.cmd-grid>*{min-width:0;max-width:100%}.browser{max-width:100%}.url{min-width:0}
 .browser{background:#071426;border:1px solid #c4ced6;border-radius:18px;overflow:hidden;box-shadow:0 26px 70px rgba(10,20,35,.18)}
 .browser-bar{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#eef2f4}
 .dot{width:10px;height:10px;border-radius:50%;background:#b7c2cb}
@@ -179,10 +180,22 @@ footer{background:#111;color:#fff;padding:54px 0 62px}
 footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:14px 0 0}
 .foot-links{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
 .foot-links a{color:#dbe3ea;text-decoration:none;font-size:15px;font-weight:600;padding:10px 12px;min-height:44px;display:flex;align-items:center}
-@media(max-width:1080px){nav{display:none}.agent-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:980px){.hero-grid,.flag-grid,.news-grid,.cmd-grid,.about-grid,.book-grid,.pillars,.cmd-highlights{grid-template-columns:1fr}.guide-visual{grid-template-columns:1fr;margin-top:92px}.stack{max-width:480px}}
+
+#products{padding:0}
+.products-intro{padding:88px 0 20px}
+.product-block{padding:88px 0}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px;margin-top:52px}
+.product-card{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff;display:flex;flex-direction:column}
+.product-card h3{font-size:21px;line-height:1.18;letter-spacing:-.025em;margin:14px 0 8px}
+.product-card p{color:var(--muted);font-size:14.5px;margin:0 0 18px}
+.product-card .pc-price{font-family:Montserrat,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.03em;margin-top:auto}
+.product-card .pc-price span{font-family:"Open Sans",sans-serif;font-weight:400;font-size:12.5px;color:var(--faint)}
+.product-card a{color:var(--red);font-family:Montserrat,sans-serif;font-weight:700;font-size:14.5px;text-decoration:none;margin-top:10px;min-height:44px;display:flex;align-items:center}
+@media(max-width:1080px){.agent-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:980px){.hero-grid,.flag-grid,.news-grid,.cmd-grid,.about-grid,.book-grid,.pillars,.cmd-highlights{grid-template-columns:minmax(0,1fr)}.guide-visual{grid-template-columns:1fr;margin-top:92px}.stack{max-width:480px}}
+@media(max-width:760px){.nav-cta{display:none}nav{gap:18px}nav a{font-size:15.5px}}
 @media(max-width:640px){
- section{padding:64px 0}.hero{padding:40px 0 60px}.wrap,.narrow{width:calc(100% - 36px)}
+ section{padding:64px 0}.product-block,.products-intro{padding:64px 0}.products-intro{padding-bottom:8px}.hero{padding:40px 0 60px}.wrap,.narrow{width:calc(100% - 36px)}
  .nav{min-height:78px;gap:14px}.nav-cta{font-size:13px;padding:10px 16px;border-radius:18px;max-width:190px}.brand .sp{font-size:25px}
  .btn{width:100%;padding:16px 22px;font-size:16px}.cta-row{display:grid}
  .hero-visual{padding:26px 20px 0}.book-main{grid-template-columns:1fr;padding:26px}.book-main img{width:205px}
@@ -198,11 +211,9 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
  <div class="wrap nav">
   <a class="brand" href="#top" aria-label="Suresh Parimi — home"><span class="sp">S<span>P</span></span><small>SURESH PARIMI</small></a>
   <nav aria-label="Sections">
-   <a href="#udemy">Udemy<br>Courses</a>
-   <a href="#ebooks">Ebooks</a>
-   <a href="#agents">AI<br>Agents</a>
-   <a href="#free-guide">Free<br>Guide</a>
+   <a href="#products">Products</a>
    <a href="#about">About</a>
+   <a href="#faq">FAQ</a>
   </nav>
   <a class="nav-cta" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Get the Free AI QA Guide</a>
  </div>
@@ -215,40 +226,155 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
   <div class="wrap">
    <div class="hero-grid">
     <div>
-     <div class="eyebrow">UDEMY COURSES · EBOOKS · AI AGENTS</div>
+     <div class="eyebrow">PRODUCTS · EBOOKS · COURSES</div>
      <h1>AI QA Content You Can <em>Learn From and Use</em></h1>
      <p class="authority">Quality Engineering Lead · AI Evaluation Architect<br><span class="cos">PostNL · Canon · Dolby · Pfizer · J.P. Morgan</span></p>
-     <p class="hero-sub">I create and sell content for QA engineers, SDETs and leads: <strong>courses on Udemy, practical ebooks, and AI Agents</strong> — built from real work evaluating LLM, RAG and agentic systems in production. Everything is self-paced, on your schedule.</p>
+     <p class="hero-sub">I create and sell content for QA engineers, SDETs and leads: <strong>Your Personalized AI Job Search Agent, practical ebooks, and Courses</strong> — built from real work evaluating LLM, RAG and agentic systems in production. Everything is self-paced, on your schedule.</p>
     </div>
     <div class="hero-visual">
-     <img src="assets/img-2a42f565.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi — eight engineering specialists connected from product intelligence to a human release decision">
+     <img src="assets/img-6e07ebfd.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi — eight engineering specialists connected from product intelligence to a human release decision">
      <div class="hero-caption"><b>Suresh Parimi</b><span>Course creator · author · AI Agent builder</span></div>
     </div>
    </div>
    <div class="cta-row">
-    <a class="btn btn-red" href="#udemy">See the Udemy Course</a>
+    <a class="btn btn-red" href="#products">Browse Products</a>
     <a class="btn btn-outline" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Get the Free AI QA Guide</a>
    </div>
 
-   <div class="pillars">
-    <a class="pillar" href="#udemy"><small>01 · UDEMY</small><h3>Online Courses</h3><p>AI QA Evaluation, end to end — golden datasets, LLM-as-judge, RAG quality and release evidence. Coming soon on Udemy.</p><b>Preview the course →</b></a>
-    <a class="pillar" href="#ebooks"><small>02 · EBOOKS</small><h3>Books by S. Parimi</h3><p>Advanced Rovo Agents for Jira is live now for €4.99. Testing the Untestable is next.</p><b>Browse the ebooks →</b></a>
-    <a class="pillar" href="#agents"><small>03 · AI AGENTS</small><h3>Agents That Work</h3><p>Your Personalized AI Job Search Agent, the Job Search AI Agent, plus eight Rovo engineering specialists for Jira.</p><b>Meet the agents →</b></a>
-   </div>
   </div>
  </div>
 
- <div class="wrap"><hr class="rule"></div>
 
- <!-- UDEMY -->
- <section id="udemy">
+
+ <!-- PRODUCTS -->
+ <section id="products">
+  <div class="products-intro">
+   <div class="wrap">
+    <div class="kicker">ALL PRODUCTS, ONE PLACE</div>
+    <h2>Products</h2>
+    <p class="lede" style="margin-top:24px;max-width:880px">Your Personalized AI Job Search Agent, ebooks, Courses and the free guide — together below, with the full details for each one in this section.</p>
+    <div class="product-grid">
+     <article class="product-card"><span class="pill pill-live">● LIVE NOW</span><h3>Your Personalized AI Job Search Agent</h3><p>Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent.</p><div class="pc-price">€33.99 <span>+ VAT</span></div><a href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Buy on Gumroad →</a><a href="#job-search-agent" style="margin-top:0">Watch the demo ↓</a></article>
+     <article class="product-card"><span class="pill pill-live">● LIVE NOW</span><h3>Advanced Rovo Agents for Jira</h3><p>87-page ebook: build and evaluate eight engineering specialists.</p><div class="pc-price">€4.99 <span>+ VAT</span></div><a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Buy the ebook →</a><a href="#rovo-ebook" style="margin-top:0">Details ↓</a></article>
+     <article class="product-card"><span class="pill pill-soon">COMING SOON</span><h3>Testing the Untestable</h3><p>The next ebook: testing systems that never answer the same way twice.</p><div class="pc-price">Coming soon</div><a href="#testing-the-untestable">Details ↓</a></article>
+     <article class="product-card"><span class="pill pill-soon">COMING SOON</span><h3>Courses</h3><p>AI QA Evaluation, end to end — golden datasets, LLM-as-judge, RAG quality and release evidence.</p><div class="pc-price">Coming soon</div><a href="#courses">Preview the course ↓</a></article>
+     <article class="product-card"><span class="pill pill-live">● FREE</span><h3>The Fast-Track AI QA Roadmap</h3><p>12-page free guide: skills, projects, tools and a 90-day roadmap.</p><div class="pc-price">€0 <span>free</span></div><a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Get the free guide →</a><a href="#free-guide" style="margin-top:0">Details ↓</a></article>
+    </div>
+   </div>
+  </div>
+  <!-- PRODUCT: AGENT -->
+ <div class="product-block" id="job-search-agent">
   <div class="wrap">
-   <span class="pill pill-udemy">UDEMY · COMING SOON</span>
-   <h2 style="margin-top:22px">AI QA Evaluation on Udemy</h2>
-   <p class="flag-sub">Build Production-Ready Evaluation Systems End to End</p>
+   <div class="kicker">PRODUCT 01 · AI JOB SEARCH AGENT</div>
+   <h2>Your Personalized AI Job Search Agent</h2>
+   <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">Set up live with Suresh — it does the heavy lifting of your job search</p>
+   <p class="lede" style="margin-top:24px;max-width:880px">Stop spending your evenings refreshing job boards. Your Personalized AI Job Search Agent is built around your target roles, locations and CV: it searches around the clock, tailors a CV to each job description, helps get applications out, and tracks every role, recruiter and follow-up in one command center — while you stay in control of the decisions that matter.</p>
+
+   <div class="cmd-highlights">
+    <div class="cmd-highlight live">
+     <small>INCLUDED WITH YOUR PURCHASE</small>
+     <h3>Live 1:1 setup included</h3>
+     <p>Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent. It is configured around your target roles, locations and CV, so you are not left to figure it out alone.</p>
+    </div>
+    <div class="cmd-highlight visa">
+     <small>KEY BENEFIT · INDIA → EU</small>
+     <h3>Find jobs with visa sponsorship from India to the EU</h3>
+     <p>Your agent is set up to surface EU roles that mention visa sponsorship or relocation support, so candidates in India can focus their applications where sponsorship is on the table. Sponsorship is always the employer&rsquo;s decision and varies by role and country.</p>
+    </div>
+   </div>
+
+   <div class="cmd-grid">
+    <figure style="margin:0">
+     <div class="browser">
+      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">Your Personalized AI Job Search Agent — commercial demo · 77 seconds</span></div>
+      <video controls playsinline preload="metadata" poster="assets/img-0a6f509d.jpg" aria-label="Your Personalized AI Job Search Agent commercial demo video with narration: the SIA Skills in Action intro, then the real dashboard — 24/7 EU and USA discovery, pipeline, JD-fitment scores, recruiters and resume PDFs">
+       <source src="assets/jscommander-walkthrough.mp4" type="video/mp4">
+       Your browser does not support HTML5 video.
+      </video>
+     </div>
+     <figcaption class="cmd-caption">Press play, sound on: a 77-second narrated commercial demo — the SIA Skills in Action intro, then the real dashboard I use: 24/7 EU + USA discovery, pipeline, JD-fitment scores, recruiters and the exact resume PDF on every role.</figcaption>
+    </figure>
+
+    <div>
+     <ul class="feature-list">
+      <li><span class="tick">✓</span><div><b>Visa-sponsorship roles — India to the EU</b><span>EU openings that mention visa sponsorship or relocation support, flagged for candidates applying from India.</span></div></li>
+      <li><span class="tick">✓</span><div><b>24/7 job discovery — EU + USA</b><span>New matched roles surfaced continuously, not when you remember to look.</span></div></li>
+      <li><span class="tick">✓</span><div><b>JD-mirrored CVs with a fitment score</b><span>Your real experience rewritten to the job description, scored on every role.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Exact resume PDF per application</b><span>The precise CV that was sent, attached to the card — no guessing what they read.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Recruiter tracking</b><span>Who posted it, how to reach them, and when to follow up, beside the role.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Status lanes</b><span>Discovered, applied, interviewing, blocked — every role in its true state.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Interviews &amp; next best actions</b><span>What needs you today: follow-ups due, interviews to prepare for, stale roles to revive.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Skills-in-demand intelligence</b><span>What the market keeps asking for — and where your CV already matches.</span></div></li>
+      <li><span class="tick">✓</span><div><b>Countdown mission dashboard</b><span>Your search run like a mission, with a clock on it, so urgency never fades.</span></div></li>
+     </ul>
+     <div class="price" style="margin:0 0 18px"><b>€33.99</b><span>+ VAT · via Gumroad</span></div>
+     <div style="display:flex;flex-wrap:wrap;gap:14px">
+      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Get Your Personalized AI Job Search Agent — €33.99 →</a>
+      <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Ask about the agent</a>
+     </div>
+     <p class="cmd-note"><strong>€33.99 + VAT via Gumroad.</strong> Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent.</p>
+    </div>
+   </div>
+
+  </div>
+ </div>
+
+  <!-- PRODUCTS: EBOOKS -->
+ <div class="product-block books" id="ebooks">
+  <div class="wrap">
+   <div class="kicker">PRODUCTS 02–03 · EBOOKS</div>
+   <h2>Field Guides from Production Work</h2>
+   <p class="lede" style="margin-top:24px">Short, practical ebooks by S. Parimi — written for engineers who have to ship, evaluate and defend AI systems, not just demo them. Instant download, read anywhere.</p>
+
+   <div class="book-grid">
+    <article class="book-main" id="rovo-ebook">
+     <img src="assets/img-6e07ebfd.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi">
+     <div>
+      <span class="pill pill-live">● LIVE NOW</span>
+      <h3>Advanced Rovo Agents for Jira</h3>
+      <p><strong style="color:#111">Build and Evaluate Eight Engineering Specialists.</strong> Product intelligence, refinement, architecture, development, quality engineering, agile delivery, operations and release readiness — connected by real handoffs, and ending where it should: a human release decision.</p>
+      <div class="chips"><span class="chip">87 pages</span><span class="chip">PDF ebook</span><span class="chip">8 Rovo agents</span><span class="chip">Evaluation included</span></div>
+      <div class="price"><b>€4.99</b><span>+ VAT · instant download via Gumroad</span></div>
+      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Buy the Ebook on Gumroad →</a>
+     </div>
+    </article>
+
+    <article class="book-soon" id="testing-the-untestable">
+     <div class="soon-cover"><span>IN PROGRESS</span><b style="margin-top:12px">Testing the<br>Untestable</b><p style="margin:12px 0 0;font-size:13px">S. PARIMI</p></div>
+     <span class="pill pill-soon">COMING SOON</span>
+     <h3>Testing the Untestable</h3>
+     <p>The next ebook: how to test systems that never answer the same way twice — LLM evaluation, RAG quality, agentic test generation and release governance for AI products.</p>
+     <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Follow for the launch</a>
+    </article>
+   </div>
+   <div class="agents-box">
+    <div class="kicker">ROVO AGENTS FOR JIRA</div>
+    <h3>Eight Engineering Specialists,<br>One Human Release Decision</h3>
+    <p class="lede" style="margin-top:20px">The agent system from the ebook — each specialist drafts its part of the work and hands off to the next, with evaluation on the agents themselves and a person making the final call.</p>
+    <div class="agent-grid">
+     <div class="agent"><small>01</small><b>Product Intelligence</b><span>Turns signals and tickets into a clear problem worth solving.</span></div>
+     <div class="agent"><small>02</small><b>Refinement</b><span>Sharpens stories, acceptance criteria and edge cases.</span></div>
+     <div class="agent"><small>03</small><b>Architecture</b><span>Drafts options, trade-offs and decision records.</span></div>
+     <div class="agent"><small>04</small><b>Development</b><span>Breaks work down and prepares implementation context.</span></div>
+     <div class="agent"><small>05</small><b>Quality Engineering</b><span>Test design, risks and evaluation checks for the change.</span></div>
+     <div class="agent"><small>06</small><b>Agile Delivery</b><span>Keeps flow, dependencies and blockers visible.</span></div>
+     <div class="agent"><small>07</small><b>Operations</b><span>Watches incidents, runbooks and what production is saying.</span></div>
+     <div class="agent"><small>08</small><b>Release Readiness</b><span>Assembles the evidence pack for the human go / no-go.</span></div>
+    </div>
+    <a class="btn btn-dark" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Get the Rovo Agents Ebook — €4.99</a>
+   </div>
+
+  </div>
+ </div>
+  <!-- PRODUCT: COURSES -->
+ <div class="product-block" id="courses">
+  <div class="wrap">
+   <span class="pill pill-udemy">PRODUCT 04 · COURSES · COMING SOON</span>
+   <h2 style="margin-top:22px">Courses</h2>
+   <p class="flag-sub">AI QA Evaluation — Build Production-Ready Evaluation Systems End to End</p>
    <p class="flag-tools">Playwright · TypeScript · Python · DeepEval · Arize Phoenix · RAGAS · Rovo<br>+ Release Governance</p>
-   <p class="flag-red">An on-demand Udemy course · 100% hands-on</p>
-   <p class="big-copy"><strong>My AI QA Evaluation course is coming to Udemy.</strong> It is a project-based, on-demand course for testing production-ready LLM, RAG and agentic systems with today’s leading evaluation tooling — built <strong>entirely around real-world quality work</strong>, so you can apply what you learn immediately: <strong>golden datasets, LLM-as-judge rubrics, RAG groundedness, conversational AI testing, agentic test generation, CI quality gates and evidence packs</strong> a release lead would actually sign.</p>
+   <p class="flag-red">An on-demand course · 100% hands-on</p>
+   <p class="big-copy"><strong>My AI QA Evaluation course is coming soon, available on Udemy when it goes live.</strong> It is a project-based, on-demand course for testing production-ready LLM, RAG and agentic systems with today’s leading evaluation tooling — built <strong>entirely around real-world quality work</strong>, so you can apply what you learn immediately: <strong>golden datasets, LLM-as-judge rubrics, RAG groundedness, conversational AI testing, agentic test generation, CI quality gates and evidence packs</strong> a release lead would actually sign.</p>
    <p class="big-copy">Watch it whenever it suits you, pause, rewind, and build along — <strong>end-to-end practical projects created by Suresh Parimi</strong>, a quality engineering lead and AI evaluation architect working on conversational AI in production, where the output changes every run and the release decision still has to be defended.</p>
 
    <div class="flag-grid">
@@ -276,128 +402,22 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
       <li><span class="tick">✓</span><div><b>Agentic testing with Rovo</b><span>Engineering agents that draft, humans who decide — with evaluation on the agents themselves.</span></div></li>
       <li><span class="tick">✓</span><div><b>Release governance</b><span>CI quality gates and evidence packs that turn evaluation scores into a go / no-go decision.</span></div></li>
      </ul>
-     <p class="lede" style="margin-top:32px;font-size:16.5px">The course is in production. Price, curriculum and launch date will be on Udemy when it goes live — get the free guide below and you will hear about the launch first.</p>
+     <p class="lede" style="margin-top:32px;font-size:16.5px">The course is in production. Price, curriculum and launch date will be listed where the course is available on Udemy when it goes live — get the free guide below and you will hear about the launch first.</p>
     </div>
    </div>
 
    <div class="cta-row">
-    <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Coming Soon on Udemy — Get Notified</a>
+    <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Courses Coming Soon — Get Notified</a>
     <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Follow on LinkedIn</a>
    </div>
    <p class="cta-note" style="color:#33506e;font-weight:600">On-demand and project-based — learn anywhere, anytime</p>
   </div>
- </section>
+ </div>
 
- <!-- EBOOKS -->
- <section class="books" id="ebooks">
-  <div class="wrap">
-   <div class="kicker">THE EBOOKS</div>
-   <h2>Field Guides from Production Work</h2>
-   <p class="lede" style="margin-top:24px">Short, practical ebooks by S. Parimi — written for engineers who have to ship, evaluate and defend AI systems, not just demo them. Instant download, read anywhere.</p>
-
-   <div class="book-grid">
-    <article class="book-main">
-     <img src="assets/img-2a42f565.jpg" alt="Cover of Advanced Rovo Agents for Jira by S. Parimi">
-     <div>
-      <span class="pill pill-live">● LIVE NOW</span>
-      <h3>Advanced Rovo Agents for Jira</h3>
-      <p><strong style="color:#111">Build and Evaluate Eight Engineering Specialists.</strong> Product intelligence, refinement, architecture, development, quality engineering, agile delivery, operations and release readiness — connected by real handoffs, and ending where it should: a human release decision.</p>
-      <div class="chips"><span class="chip">87 pages</span><span class="chip">PDF ebook</span><span class="chip">8 Rovo agents</span><span class="chip">Evaluation included</span></div>
-      <div class="price"><b>€4.99</b><span>+ VAT · instant download via Gumroad</span></div>
-      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Buy the Ebook on Gumroad →</a>
-     </div>
-    </article>
-
-    <article class="book-soon">
-     <div class="soon-cover"><span>IN PROGRESS</span><b style="margin-top:12px">Testing the<br>Untestable</b><p style="margin:12px 0 0;font-size:13px">S. PARIMI</p></div>
-     <span class="pill pill-soon">COMING SOON</span>
-     <h3>Testing the Untestable</h3>
-     <p>The next ebook: how to test systems that never answer the same way twice — LLM evaluation, RAG quality, agentic test generation and release governance for AI products.</p>
-     <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Follow for the launch</a>
-    </article>
-   </div>
-  </div>
- </section>
-
- <!-- AI AGENTS -->
- <section id="agents">
-  <div class="wrap">
-   <div class="kicker">THE AI AGENTS · JSCOMMANDER</div>
-   <h2>Build Your Own Job Search AI Agent</h2>
-   <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">That does the heavy lifting of your job search</p>
-   <p class="lede" style="margin-top:24px;max-width:880px">Stop spending your evenings refreshing job boards. Your Personalized AI Job Search Agent is the Job Search AI Agent I built and run: it searches around the clock, tailors a CV to each job description, helps get applications out, and tracks every role, recruiter and follow-up in one command center — while you stay in control of the decisions that matter.</p>
-
-   <div class="cmd-highlights">
-    <div class="cmd-highlight live">
-     <small>INCLUDED WITH YOUR PURCHASE</small>
-     <h3>Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent. Live setup included</h3>
-     <p>I work with every candidate who purchases this to set up your Job Search AI Agent live — configured around your target roles, locations and CV, so you are not left to figure it out alone.</p>
-    </div>
-    <div class="cmd-highlight visa">
-     <small>KEY BENEFIT · INDIA → EU</small>
-     <h3>Find jobs with visa sponsorship from India to the EU</h3>
-     <p>Your agent is set up to surface EU roles that mention visa sponsorship or relocation support, so candidates in India can focus their applications where sponsorship is on the table. Sponsorship is always the employer&rsquo;s decision and varies by role and country.</p>
-    </div>
-   </div>
-
-   <div class="cmd-grid">
-    <figure style="margin:0">
-     <div class="browser">
-      <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">Your Personalized AI Job Search Agent — 76-second walkthrough</span></div>
-      <video controls playsinline preload="metadata" poster="assets/img-018ef56c.jpg" aria-label="Your Personalized AI Job Search Agent walkthrough video: a tour of the Job Command Center dashboard, pipeline, JD-fitment scores, recruiters and resume PDFs">
-       <source src="assets/jscommander-walkthrough.mp4" type="video/mp4">
-       Your browser does not support HTML5 video.
-      </video>
-     </div>
-     <figcaption class="cmd-caption">Press play: a 76-second walkthrough of the Your Personalized AI Job Search Agent dashboard — pipeline, JD-fitment scores, recruiters and the exact resume PDF on every role. Recruiter contact details are blurred.</figcaption>
-    </figure>
-
-    <div>
-     <ul class="feature-list">
-      <li><span class="tick">✓</span><div><b>Visa-sponsorship roles — India to the EU</b><span>EU openings that mention visa sponsorship or relocation support, flagged for candidates applying from India.</span></div></li>
-      <li><span class="tick">✓</span><div><b>24/7 job discovery — EU + USA</b><span>New matched roles surfaced continuously, not when you remember to look.</span></div></li>
-      <li><span class="tick">✓</span><div><b>JD-mirrored CVs with a fitment score</b><span>Your real experience rewritten to the job description, scored on every role.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Exact resume PDF per application</b><span>The precise CV that was sent, attached to the card — no guessing what they read.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Recruiter tracking</b><span>Who posted it, how to reach them, and when to follow up, beside the role.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Status lanes</b><span>Discovered, applied, interviewing, blocked — every role in its true state.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Interviews &amp; next best actions</b><span>What needs you today: follow-ups due, interviews to prepare for, stale roles to revive.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Skills-in-demand intelligence</b><span>What the market keeps asking for — and where your CV already matches.</span></div></li>
-      <li><span class="tick">✓</span><div><b>Countdown mission dashboard</b><span>Your search run like a mission, with a clock on it, so urgency never fades.</span></div></li>
-     </ul>
-     <div class="price" style="margin:0 0 18px"><b>€33.99</b><span>+ VAT · via Gumroad</span></div>
-     <div style="display:flex;flex-wrap:wrap;gap:14px">
-      <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Get Your Personalized AI Job Search Agent — €33.99 →</a>
-      <a class="btn btn-outline" href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">Ask about the agent</a>
-     </div>
-     <p class="cmd-note"><strong>Gumroad purchase note:</strong> Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent. Live setup included — I work with every candidate who purchases this to set up your Job Search AI Agent live, including a search set up to find jobs with visa sponsorship from India to the EU.</p>
-    </div>
-   </div>
-
-   <div class="agents-box">
-    <div class="kicker">ROVO AGENTS FOR JIRA</div>
-    <h3>Eight Engineering Specialists,<br>One Human Release Decision</h3>
-    <p class="lede" style="margin-top:20px">The agent system from the ebook — each specialist drafts its part of the work and hands off to the next, with evaluation on the agents themselves and a person making the final call.</p>
-    <div class="agent-grid">
-     <div class="agent"><small>01</small><b>Product Intelligence</b><span>Turns signals and tickets into a clear problem worth solving.</span></div>
-     <div class="agent"><small>02</small><b>Refinement</b><span>Sharpens stories, acceptance criteria and edge cases.</span></div>
-     <div class="agent"><small>03</small><b>Architecture</b><span>Drafts options, trade-offs and decision records.</span></div>
-     <div class="agent"><small>04</small><b>Development</b><span>Breaks work down and prepares implementation context.</span></div>
-     <div class="agent"><small>05</small><b>Quality Engineering</b><span>Test design, risks and evaluation checks for the change.</span></div>
-     <div class="agent"><small>06</small><b>Agile Delivery</b><span>Keeps flow, dependencies and blockers visible.</span></div>
-     <div class="agent"><small>07</small><b>Operations</b><span>Watches incidents, runbooks and what production is saying.</span></div>
-     <div class="agent"><small>08</small><b>Release Readiness</b><span>Assembles the evidence pack for the human go / no-go.</span></div>
-    </div>
-    <a class="btn btn-dark" href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Get the Rovo Agents Ebook — €4.99</a>
-   </div>
-  </div>
- </section>
-
- <div class="wrap"><hr class="rule"></div>
-
- <!-- FREE GUIDE -->
- <section class="guide" id="free-guide">
+  <!-- PRODUCT: FREE GUIDE -->
+ <div class="product-block guide" id="free-guide">
   <div class="wrap center">
-   <span class="badge-blue">FREE GUIDE</span>
+   <span class="badge-blue">PRODUCT 05 · FREE GUIDE</span>
    <h2>The Fast-Track Roadmap to Become an AI QA Engineer</h2>
    <p class="flag-sub" style="font-size:clamp(21px,2.8vw,30px)">12 pages · Yours instantly</p>
    <p style="color:var(--blue);font-style:italic;font-size:21px;margin:12px 0 0">Free (€0) on Gumroad.</p>
@@ -427,7 +447,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <li><span class="tick">✓</span><div>3 portfolio projects that prove you can evaluate real AI systems</div></li>
      <li><span class="tick">✓</span><div>30+ tools worth your time, filtered from the noise</div></li>
      <li><span class="tick">✓</span><div>A 90-day roadmap from classic QA to AI QA</div></li>
-     <li><span class="tick">✓</span><div><strong>+</strong> First word on the Udemy course launch and new ebooks</div></li>
+     <li><span class="tick">✓</span><div><strong>+</strong> First word on the Courses launch and new ebooks</div></li>
     </ul>
    </div>
 
@@ -438,6 +458,8 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
     <p class="privacy">Free (€0) on Gumroad — download it right away. Unsubscribe at any time.</p>
    </div>
   </div>
+ </div>
+
  </section>
 
  <!-- NEWSLETTER -->
@@ -455,7 +477,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
      <li><span class="tick">✓</span><div>Evaluation tools and techniques worth adopting — and what to ignore</div></li>
      <li><span class="tick">✓</span><div>Rovo agents and agentic testing patterns from real engineering work</div></li>
      <li><span class="tick">✓</span><div>Skills the AI QA job market keeps asking for, and how to prove them</div></li>
-     <li><span class="tick">✓</span><div>Udemy course, ebook and Your Personalized AI Job Search Agent launches, first</div></li>
+     <li><span class="tick">✓</span><div>Courses, ebook and Personalized AI Job Search Agent launches, first</div></li>
     </ul>
     <a class="btn btn-red" href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener" style="width:100%">Subscribe Free via Gumroad</a>
     <p class="privacy" style="text-align:center">Start with the free guide — that puts you on the list.</p>
@@ -480,7 +502,7 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
     <h2 style="font-size:clamp(34px,4.6vw,54px)">Quality for Systems That Don’t Sit Still</h2>
     <p style="margin-top:28px">Suresh leads <strong>AI evaluation and test architecture for PostNL’s conversational AI platform</strong> — the unglamorous, decisive work of proving a chatbot is grounded, safe and ready to release. Before that he led automation and releases at <strong>Canon Europe</strong>, with quality engineering across <strong>Dolby, Pfizer and J.P. Morgan’s Calypso</strong> platform.</p>
     <p>His practice sits where classic QA discipline meets AI: <strong>Playwright, TypeScript and Python</strong> on one side; <strong>LLM-as-judge, RAG evaluation, DeepEval, Arize Phoenix, RAGAS and agentic test generation</strong> on the other — held together by release governance that keeps a human in the decision.</p>
-    <p>He turns that work into content you can buy and use on your own schedule: <strong>a Udemy course, ebooks, AI Agents, a free guide and a weekly newsletter</strong> — learn the skills, prove them with projects, and ship AI you can defend.</p>
+    <p>He turns that work into content you can buy and use on your own schedule: <strong>Your Personalized AI Job Search Agent, ebooks, Courses, a free guide and a weekly newsletter</strong> — learn the skills, prove them with projects, and ship AI you can defend.</p>
    </div>
   </div>
  </section>
@@ -490,12 +512,12 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
   <div class="narrow faq">
    <div class="kicker">FAQ</div>
    <h2 style="margin-bottom:44px;font-size:clamp(36px,5vw,60px)">Questions, Answered.</h2>
-   <details><summary>What does Suresh sell here?</summary><p>Content only, in three forms: on-demand courses on Udemy, ebooks on Gumroad, and AI Agents — Your Personalized AI Job Search Agent and the Rovo engineering specialists. Plus a free guide and a weekly newsletter. Everything is self-paced, on your schedule.</p></details>
-   <details><summary>When is the Udemy course out, and what will it cost?</summary><p>The AI QA Evaluation course is in production and coming soon to Udemy. Price, full curriculum and launch date will be listed on Udemy when it goes live. Get the <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">free guide</a> and you will hear about the launch first.</p></details>
+   <details><summary>What products does Suresh sell here?</summary><p>Everything sits together under <a href="#products">Products</a>: Your Personalized AI Job Search Agent (€33.99 + VAT, live 1:1 setup included), the Advanced Rovo Agents for Jira ebook, Testing the Untestable (coming soon), Courses (coming soon), and a free AI QA guide.</p></details>
+   <details><summary>When are the Courses out, and what will they cost?</summary><p>The AI QA Evaluation course is in production and coming soon, available on Udemy when it goes live. Price, full curriculum and launch date will be listed there at launch. Get the <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">free guide</a> and you will hear about the launch first.</p></details>
    <details><summary>How do I get the free AI QA guide?</summary><p>Download it free (€0) on <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Gumroad</a> — the 12-page Fast-Track Roadmap, yours instantly. That also puts you on the AI QA Horizon Watchers list.</p></details>
    <details><summary>Who is this content for?</summary><p>Manual testers moving into automation, SDETs and QA leads whose products now include LLMs, RAG or agents, and anyone preparing for AI QA interviews who wants an order to learn things in.</p></details>
    <details><summary>What does Advanced Rovo Agents for Jira cover?</summary><p>Eight engineering specialists built as Rovo agents — from product intelligence and refinement through quality engineering and operations to release readiness — including how to evaluate the agents themselves. It is an 87-page PDF ebook, €4.99 + VAT, delivered instantly by <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Gumroad</a>.</p></details>
-   <details><summary>What is Your Personalized AI Job Search Agent?</summary><p>The Job Search AI Agent Suresh built: continuous job discovery, JD-mirrored CVs with the exact resume PDF on every card, recruiter tracking, status lanes, a countdown for urgency, and skills intelligence from the roles you are targeting. Watch the <a href="#agents">76-second walkthrough</a> above, then get it for €33.99 + VAT on <a href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Gumroad</a>.</p></details>
+   <details><summary>What is Your Personalized AI Job Search Agent?</summary><p>A job search agent set up around you: continuous job discovery, JD-mirrored CVs with the exact resume PDF on every card, recruiter tracking, status lanes and skills intelligence — including roles that mention visa sponsorship from India to the EU. Once you purchase, you receive a confirmation email and a calendar invite to work with Suresh directly in a live 1:1 meeting setting up your personalized AI job search agent. Watch the <a href="#job-search-agent">77-second narrated commercial demo</a> above, then get it for €33.99 + VAT on <a href="https://sureshparimi.gumroad.com/l/yoxyke" target="_blank" rel="noopener">Gumroad</a>.</p></details>
    <details><summary>When is Testing the Untestable out?</summary><p>The ebook is in progress. Join AI QA Horizon Watchers or follow Suresh on <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a> and you will hear about it first.</p></details>
   </div>
  </section>
@@ -505,13 +527,12 @@ footer .brand .sp span{color:#fff}.foot p{color:#aeb9c4;font-size:13.5px;margin:
  <div class="wrap foot">
   <div>
    <a class="brand" href="#top"><span class="sp">S<span>P</span></span><small>SURESH PARIMI</small></a>
-   <p>Amsterdam · Courses · Ebooks by S. Parimi · Your Personalized AI Job Search Agent &amp; Rovo AI Agents</p>
+   <p>Amsterdam · Your Personalized AI Job Search Agent · Ebooks by S. Parimi · Courses</p>
   </div>
   <div class="foot-links">
-   <a href="#udemy">Udemy course</a>
-   <a href="https://sureshparimi.gumroad.com/l/iffcph" target="_blank" rel="noopener">Free guide</a>
-   <a href="https://sureshparimi.gumroad.com/l/ymmqn" target="_blank" rel="noopener">Ebooks</a>
-   <a href="#agents">Your Personalized AI Job Search Agent</a>
+   <a href="#products">Products</a>
+   <a href="#about">About</a>
+   <a href="#faq">FAQ</a>
    <a href="https://linkedin.com/in/sparimi" target="_blank" rel="noopener">LinkedIn</a>
   </div>
  </div>
